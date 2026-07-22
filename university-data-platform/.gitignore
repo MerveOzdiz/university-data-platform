@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local configuration and secrets
+web-app/app/config.php
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Optional generated files
+coverage/
